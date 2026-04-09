@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TWONE — World Model Researcher · 涂雯</title>
+<meta name="description" content="Twone (涂雯) — World Model Researcher, Open Source Community Builder, AI × Gaming Explorer. PhD Candidate 2027." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&family=Press+Start+2P&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Game of Life canvas background -->
+<canvas id="gol-bg"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+
+<!-- Fixed EVA HUD overlays -->
+<div class="hud hud-tl">[TWONE SYSTEM v2026.04]<br/>[LIFE_OS: ACTIVE]</div>
+<div class="hud hud-tr">[MAGI-01] [MAGI-02] [MAGI-03]<br/>STATUS: SYNC 99.8%</div>
+<div class="hud hud-bl">LAT 22.5431°N &nbsp; LON 114.0579°E<br/>SHENZHEN — CN</div>
+<div class="hud hud-br">[REC ●] SIGNAL NOMINAL</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-brand">TWONE_</div>
+  <ul class="nav-menu">
+    <li><a href="#about">ABOUT</a></li>
+    <li><a href="#experience">EXPERIENCE</a></li>
+    <li><a href="#research">RESEARCH</a></li>
+    <li><a href="#projects">PROJECTS</a></li>
+    <li><a href="#timeline">TIMELINE</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-crosshair tl">+</div>
+    <div class="hero-crosshair tr">+</div>
+    <div class="hero-crosshair bl">+</div>
+    <div class="hero-crosshair br">+</div>
+
+    <h1 class="hero-title"><span id="typewriter"></span><span class="cursor">_</span></h1>
+
+    <div class="hero-tagline">
+      <p class="line">World Model Researcher</p>
+      <p class="line">Open Source Community Builder</p>
+      <p class="line">AI × Gaming Explorer</p>
+    </div>
+
+    <div class="hero-badge">
+      [ PhD Candidate 2027 · AI × Games · World Models · Embodied Intelligence ]
+    </div>
+
+    <div class="hero-social">
+      <a href="https://x.com/tokyo10086" target="_blank" rel="noopener">→ TWITTER</a>
+      <a href="https://github.com/0xtwone" target="_blank" rel="noopener">→ GITHUB</a>
+      <a href="mailto:twonehk2016@gmail.com">→ EMAIL</a>
+    </div>
+  </div>
+  <div class="hero-scroll">&gt; SCROLL TO EXPLORE_ <span class="arrow">▼</span></div>
+</section>
+
+<div class="divider warn"></div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-tag">[SECTION_01: PROFILE]</div>
+  <header class="section-head">
+    <h2>ABOUT</h2><span class="section-sub">关于我</span>
+  </header>
+
+  <div class="about-bio">
+    <p>From economics to political science, from genomics to knowledge graphs,<br/>
+       from Web3 communities to World Model research —<br/>
+       <em>a path driven by relentless curiosity.</em></p>
+    <p>6 years of cross-industry experience. Multiple 0-to-1 project launches.
+       Core contributor to open-source communities including Uncommons, GCC,
+       and Gitcoin DeSci. Kernel &amp; Network School member.</p>
+    <p class="quote">"I believe in moving from <strong>building worlds</strong> to <strong>cultivating worlds</strong>."</p>
+  </div>
+
+  <div class="about-panels">
+    <div class="panel">
+      <div class="panel-label">[EDU_LOG]</div>
+      <div class="panel-body">
+        <p><span class="gt">&gt;</span> <strong>M.A. Government &amp; Politics (Political Economy)</strong><br/>
+           The Chinese University of Hong Kong<br/>
+           <span class="dim">2016.09 – 2017.11</span></p>
+        <p><span class="gt">&gt;</span> <strong>B.A. Economics</strong><br/>
+           Minzu University of China · 中央民族大学<br/>
+           <span class="dim">2012.09 – 2016.07</span><br/>
+           Top 15% GPA · First Class Scholarship<br/>
+           Excellent Graduation Thesis Award</p>
+        <p><span class="gt">&gt;</span> <strong>Exchange — Economics</strong><br/>
+           SUNY, New York<br/>
+           <span class="dim">2014.08 – 2015.02</span></p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-label">[SKILL_MATRIX]</div>
+      <div class="panel-body">
+        <p><strong>Languages</strong><br/>
+           Mandarin (native) · English (IELTS 6.5, TOEFL in prep)<br/>
+           Cantonese (conversational)</p>
+        <p><strong>Technical</strong><br/>
+           Knowledge Graph · Python · Data Analysis<br/>
+           Blockchain / Smart Contracts</p>
+        <p><strong>Research</strong><br/>
+           Qualitative Methods · Community Ethnography<br/>
+           Network Analysis · Academic Writing (CN &amp; EN)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider line"></div>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="section-tag">[SECTION_02: CAREER_PATH]</div>
+  <header class="section-head">
+    <h2>EXPERIENCE</h2><span class="section-sub">工作经历</span>
+  </header>
+
+  <div class="timeline-exp">
+    <article class="exp-card" data-accent="green">
+      <div class="exp-year">2024<br/>— Present</div>
+      <div class="exp-body">
+        <h3><a href="https://www.gccofficial.org/" target="_blank" rel="noopener" class="exp-link">GCC</a>「Global Chinese Community of Universal Digital Commons」</h3>
+        <div class="exp-role">Investment Committee Member · Core Contributor</div>
+        <p>Supporting crypto open-source projects and public goods including DeFi HackerLabs, Funding the Commons, and INS (Institute of Network Society). As Asia Round single booster, reviewed 80+ projects and granted funding to 10 of them through decentralized governance.</p>
+      </div>
+    </article>
+
+    <article class="exp-card" data-accent="green">
+      <div class="exp-year">2022<br/>— 2024</div>
+      <div class="exp-body">
+        <h3><a href="https://uncommons.cc/" target="_blank" rel="noopener" class="exp-link">Uncommons</a></h3>
+        <div class="exp-role">Community Lead · Core Contributor</div>
+        <p>Led the transformation from Green Pill CN to Uncommons. Built community governance framework, website, organizational structure and workflows from scratch. Drove crypto knowledge sharing, co-learning, content co-creation, and events across Telegram, WeChat, Discord, and Twitter. Hosted AMAs and crypto side events.</p>
+      </div>
+    </article>
+
+    <article class="exp-card" data-accent="cyan">
+      <div class="exp-year">2023<br/>— 2024</div>
+      <div class="exp-body">
+        <h3>Gitcoin DeSci / DeSci Asia</h3>
+        <div class="exp-role">Working Group Member · Multi-sig Holder</div>
+        <p>Helped Green Pill CN donate in the first Gitcoin DeSci Beta Round, partnering with Moon DAO on outreach. Planned and executed Gitcoin DeSci Rounds 20 &amp; 21 — GG20 became the first round supporting multilingual applications including Chinese. Reviewed 70+ DeSci projects and led online AMAs.</p>
+      </div>
+    </article>
+
+    <article class="exp-card" data-accent="orange">
+      <div class="exp-year">2021<br/>— 2022</div>
+      <div class="exp-body">
+        <h3>Ali Health · 阿里健康</h3>
+        <div class="exp-role">Knowledge Graph PM</div>
+        <p>Built medical knowledge graphs including CCT Chinese terminology set. Designed vaccine ontology and KBQA natural-language QA tools powering Alibaba Health's AI content editor. Delivered vaccine content for Yilu (医鹿) and achieved 20%+ content penetration OKR ahead of schedule. Shipped content tools across feed, WeChat, mini-programs and communities with segmented recommendation.</p>
+      </div>
+    </article>
+
+    <article class="exp-card" data-accent="orange">
+      <div class="exp-year">2018<br/>— 2021</div>
+      <div class="exp-body">
+        <h3>BGI Genomics · 华大基因</h3>
+        <div class="exp-role">Government Project Manager</div>
+        <p>Managed 64 government projects nationwide; participated in the Luzhou (Sichuan) government bidding. Deployed as city-level lead in Zhangjiakou, Hebei — established BGI's special task force and coordinated with the Health Commission. Participated in COVID-19 testing, Shenzhen newborn hearing-loss gene screening, and Greater Bay Area / Shenzhen NIPT health economics research.</p>
+      </div>
+    </article>
+
+    <article class="exp-card" data-accent="purple">
+      <div class="exp-year">2012<br/>— 2016</div>
+      <div class="exp-body">
+        <h3>Minsheng Times · 民声时报</h3>
+        <div class="exp-role">Honorary President · News Director · Reporter</div>
+        <p>Reporter (2012–2013): authored 60+ articles, Best Reporter of 2012. News Director (2013–2015): as special correspondent for China Economic Information Magazine, reported from the China–Vietnam border — feature <em>"Undercurrents at the China–Vietnam Border"</em> published as cover story (2014, Issue 18: pp.30–31). Honorary President (2015–2016): founded the "Study Abroad Journal" column with 10+ pieces.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="divider warn"></div>
+
+<!-- RESEARCH -->
+<section class="section" id="research">
+  <div class="section-tag">[SECTION_03: RESEARCH_INTEREST]</div>
+  <header class="section-head">
+    <h2>RESEARCH</h2><span class="section-sub">研究方向</span>
+  </header>
+
+  <blockquote class="research-quote">
+    "AI-generated social game worlds can serve as infrastructure<br/>
+    for humans to accumulate diverse life experiences.<br/><br/>
+    How do we design such worlds to produce real,<br/>
+    transferable human experiences?"
+  </blockquote>
+
+  <div class="research-grid">
+    <div class="research-card">
+      <div class="rq-label">[RQ_01]</div>
+      <h3>WORLD MODELS × GAMES</h3>
+      <div class="rq-cn">世界模型 × 游戏</div>
+      <p>How does AI move from "talking" to "understanding the world"? Exploring the paradigm shift from language models to world models — from SimCity's "operable analogy" to Genie 3's generative interactive worlds.</p>
+      <div class="rq-keys">World Model · Game Design · Social Simulation · Emergent Behavior · Generative Agents</div>
+    </div>
+
+    <div class="research-card">
+      <div class="rq-label">[RQ_02]</div>
+      <h3>EMBODIED INTELLIGENCE</h3>
+      <div class="rq-cn">具身智能</div>
+      <p>Letting AI access "first-hand world data" through sensors. Building the OpenClaw Lobster: a physical AI agent with cameras and microphones, collecting training data for world models in real environments.</p>
+      <div class="rq-keys">Embodiment · Sensor Fusion · OpenClaw SDK · Physical AI · Perception Loop</div>
+    </div>
+
+    <div class="research-card">
+      <div class="rq-label">[RQ_03]</div>
+      <h3>AI-MEDIATED SOCIAL WORLDS</h3>
+      <div class="rq-cn">AI 介导的社会世界</div>
+      <p>4 years of DAO governance as a living lab for studying emergent social norms. How do humans self-organize when rules are code and authority is distributed? Bridging computational social science with game design.</p>
+      <div class="rq-keys">DAO Governance · Computational Social Science · Digital Ethnography · Collective Intelligence</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider line"></div>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="section-tag">[SECTION_04: PROJECTS]</div>
+  <header class="section-head">
+    <h2>PROJECTS</h2><span class="section-sub">项目和作品</span>
+  </header>
+
+  <h3 class="sub-head">// HACKATHON PROJECTS · 黑客松项目</h3>
+
+  <div class="projects-grid">
+    <a class="proj-card" href="https://devfolio.co/projects/guardian-of-galaxeth-df6d" target="_blank" rel="noopener">
+      <div class="proj-emoji">🛡️</div>
+      <h4>GUARDIAN OF GALAXETHS</h4>
+      <p>Play-to-learn full-chain game</p>
+      <ul class="awards">
+        <li>🏆 ETHKL Finalist 1st Prize</li>
+        <li>🏆 WLD Best Public Goods</li>
+        <li>🏆 Scroll Best Community App</li>
+      </ul>
+      <div class="proj-link">View on Devfolio →</div>
+    </a>
+
+    <a class="proj-card" href="https://github.com/0xtwone/simulated-agent-evolution" target="_blank" rel="noopener">
+      <div class="proj-emoji">🧬</div>
+      <h4>SIMULATED EVOLUTION · 模拟进化</h4>
+      <p>AI agents self-evolving in a simulated universe, awakening to ask: "Are we living in a simulation?"</p>
+      <ul class="awards">
+        <li>🏆 Super Creator Live Demo</li>
+        <li>🏆 暴造 BOOM 2026 Entry</li>
+      </ul>
+      <div class="proj-link">View on GitHub →</div>
+    </a>
+
+    <a class="proj-card" href="https://dorahacks.io/buidl/15162" target="_blank" rel="noopener">
+      <div class="proj-emoji">🔒</div>
+      <h4>VOXGUARD</h4>
+      <p>ZK-based anonymous whistleblowing platform for protecting victims in Latin America</p>
+      <ul class="awards">
+        <li>🏆 Polygon Best ZK Apps</li>
+        <li>🏆 Circle Best Real-World Solution</li>
+      </ul>
+      <div class="proj-link">View on DoraHacks →</div>
+    </a>
+
+    <a class="proj-card" href="https://ethglobal.com/showcase/silent-wars-dpayg" target="_blank" rel="noopener">
+      <div class="proj-emoji">⚔️</div>
+      <h4>SILENT WARS</h4>
+      <p>Full-chain game for anti-censorship and governance</p>
+      <ul class="awards">
+        <li>🏆 EF Best Use of MACI (5th)</li>
+        <li>🏆 Dynamic Best TG Mini App</li>
+      </ul>
+      <div class="proj-link">View on ETHGlobal →</div>
+    </a>
+
+    <a class="proj-card" href="https://github.com/bigsongeth/Nemwork" target="_blank" rel="noopener">
+      <div class="proj-emoji">🐾</div>
+      <h4>NEMO</h4>
+      <p>Blockchain-based AI Pet platform — manage crypto assets and socialize with NFT pets (Polkadot + Aptos)</p>
+      <ul class="awards">
+        <li>🏆 Base Builder House 2nd Prize</li>
+        <li>🏆 Consensus HK 2025 Polkadot Best</li>
+      </ul>
+      <div class="proj-link">View on GitHub →</div>
+    </a>
+
+    <div class="proj-card wip">
+      <div class="proj-emoji">🦞</div>
+      <h4>OPENCLAW LOBSTER</h4>
+      <p>Embodied AI agent — a lobster robot with cameras collecting world-model training data</p>
+      <ul class="awards">
+        <li>🔧 In Progress</li>
+      </ul>
+      <div class="proj-link">[ COMING SOON ]</div>
+    </div>
+  </div>
+
+  <h3 class="sub-head">// WRITING &amp; REPORTS · 内容报告</h3>
+
+  <div class="pub-list">
+    <a class="pub" href="https://www.wublock123.com/index.php?m=content&amp;c=index&amp;a=show&amp;catid=44&amp;id=21470" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_01]</span>
+      <span class="pub-title">Web3 Public Goods Ecosystem Research Report<br/><em>Web3 公共物品生态研究报告</em></span>
+      <span class="pub-src">→ wublock123.com</span>
+    </a>
+    <a class="pub" href="https://foresightnews.pro/article/detail/49162" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_02]</span>
+      <span class="pub-title">Crypto Regulation Puzzle: Binance, Geopolitical Compliance and Tomorrow's World<br/><em>加密监管谜题的东方解法</em></span>
+      <span class="pub-src">→ foresightnews.pro</span>
+    </a>
+    <a class="pub" href="https://matters.town/a/ql1hq3nl5uav" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_03]</span>
+      <span class="pub-title">DeSci Report: Why Humans Must Die</span>
+      <span class="pub-src">→ matters.town</span>
+    </a>
+    <a class="pub" href="https://blog.uncommons.cc/cryptoflight-vol-2/" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_04]</span>
+      <span class="pub-title">Network School &amp; Balaji: A Meso-level Network Society Experiment<br/><em>一个中观网络社会实验</em></span>
+      <span class="pub-src">→ blog.uncommons.cc</span>
+    </a>
+    <a class="pub" href="https://blog.uncommons.cc/alephcrecimiento/" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_05]</span>
+      <span class="pub-title">Argentina's Crypto Path: The Crecimiento Movement<br/><em>阿根廷加密经济特区报告</em></span>
+      <span class="pub-src">→ blog.uncommons.cc</span>
+    </a>
+    <div class="pub static">
+      <span class="pub-id">[PUB_06]</span>
+      <span class="pub-title">Feature: "Undercurrents at the China–Vietnam Border"<br/><em>中越边境：潜流</em></span>
+      <span class="pub-src">China Economic Info, 2014(18):30-31</span>
+    </div>
+    <div class="pub static">
+      <span class="pub-id">[PUB_07]</span>
+      <span class="pub-title">"World Models: Paradigm Shift from Language to Physical Reality"</span>
+      <span class="pub-src">Shenzhen Tech Talk, 2026.03</span>
+    </div>
+    <a class="pub" href="https://mp.weixin.qq.com/s/jWAA_0JKBUAnKwAAmw55gQ" target="_blank" rel="noopener">
+      <span class="pub-id">[PUB_08]</span>
+      <span class="pub-title">从 SimCity 到 Genie 3：三十年来，我们一直在教机器「想象」世界</span>
+      <span class="pub-src">→ mp.weixin.qq.com</span>
+    </a>
+  </div>
+</section>
+
+<div class="divider warn"></div>
+
+<!-- TIMELINE -->
+<section class="section" id="timeline">
+  <div class="section-tag">[SECTION_05: TIMELINE]</div>
+  <header class="section-head">
+    <h2>TIMELINE</h2><span class="section-sub">时间线</span>
+  </header>
+
+  <div class="tl">
+    <div class="tl-row"><span class="tl-year">2026</span><span class="tl-line"></span><span class="tl-evt">PhD Application · AI × Gaming Transition<br/>World Model research &amp; talks · SIMULATED EVOLUTION · 暴造 BOOM 2026</span></div>
+    <div class="tl-row"><span class="tl-year">2025</span><span class="tl-line"></span><span class="tl-evt">World Model direction confirmed<br/>OpenClaw Lobster · Embodied AI demo · Nemo wins Consensus HK Polkadot Best</span></div>
+    <div class="tl-row"><span class="tl-year">2024</span><span class="tl-line"></span><span class="tl-evt">ETHKL 1st Prize · Network School (Balaji)<br/>Crecimiento Argentina · VoxGuard · Silent Wars · global hackathon circuit</span></div>
+    <div class="tl-row"><span class="tl-year">2023</span><span class="tl-line"></span><span class="tl-evt">Digital nomad · GCC core contributor<br/>Gitcoin DeSci working group · Uncommons → GCC transition</span></div>
+    <div class="tl-row"><span class="tl-year">2022</span><span class="tl-line"></span><span class="tl-evt">Entered Web3 · Uncommons community lead<br/>Career pivot from traditional tech</span></div>
+    <div class="tl-row"><span class="tl-year">2021</span><span class="tl-line"></span><span class="tl-evt">Ali Health (Alibaba) · Knowledge Graph PM<br/>Medical content AI editor</span></div>
+    <div class="tl-row"><span class="tl-year">2018</span><span class="tl-line"></span><span class="tl-evt">BGI Genomics · 64 government projects nationwide<br/>COVID-19 testing · newborn screening</span></div>
+    <div class="tl-row"><span class="tl-year">2016</span><span class="tl-line"></span><span class="tl-evt">CUHK · M.A. Government &amp; Politics<br/>Hong Kong · Greater China studies</span></div>
+    <div class="tl-row"><span class="tl-year">2014</span><span class="tl-line"></span><span class="tl-evt">SUNY exchange · New York<br/>China Economic Info Magazine cover story</span></div>
+    <div class="tl-row"><span class="tl-year">2012</span><span class="tl-line"></span><span class="tl-evt">Minzu University · Economics<br/>Editor-in-Chief, Minsheng Times</span></div>
+  </div>
+</section>
+
+<div class="divider warn"></div>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="foot-panel">
+    <div class="foot-status">[SYSTEM_STATUS: ONLINE]</div>
+    <div class="foot-name">TWONE — World Model Researcher</div>
+    <p class="foot-motto">"From building worlds to cultivating worlds."<br/><em>从建造世界，到培育世界。</em></p>
+    <div class="foot-links">
+      <a href="https://x.com/tokyo10086" target="_blank" rel="noopener">[ Twitter ]</a>
+      <a href="https://github.com/0xtwone" target="_blank" rel="noopener">[ GitHub ]</a>
+      <a href="mailto:twonehk2016@gmail.com">[ Email ]</a>
+    </div>
+    <div class="foot-copy">© 2026 Twone. All rights reserved.<br/>[LIFE_OS v2026 · MAGI APPROVED]</div>
+  </div>
+</footer>
+
+<script src="js/gameOfLife.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
