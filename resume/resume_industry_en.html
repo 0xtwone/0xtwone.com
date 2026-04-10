@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tu Wen (Twone) — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+  :root{--ink:#1a1a1a;--dim:#444;--light:#777;--rule:#ccc;--accent:#1f4e79;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Inter',sans-serif;font-size:10.5pt;color:var(--ink);background:#fff;line-height:1.5;}
+  .page{width:210mm;height:297mm;overflow:hidden;margin:0 auto;padding:12mm 16mm 10mm 18mm;background:#fff;}
+
+  /* Header */
+  .hdr{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2.5px solid var(--ink);padding-bottom:6px;margin-bottom:8px;}
+  .hdr-name{font-family:'EB Garamond',Georgia,serif;font-size:24pt;font-weight:600;line-height:1.1;}
+  .hdr-info{text-align:right;font-size:9pt;color:var(--dim);line-height:1.6;}
+  .hdr-info a{color:var(--dim);text-decoration:none;}
+
+  /* Summary */
+  .summary{font-size:9.5pt;color:var(--dim);margin-bottom:8px;line-height:1.5;border-left:3px solid var(--accent);padding:4px 0 4px 10px;}
+
+  /* Section */
+  section{margin-bottom:7px;}
+  .st{font-size:8.5pt;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:var(--accent);border-bottom:1px solid var(--rule);padding-bottom:2px;margin-bottom:5px;}
+
+  /* Education */
+  .edu{display:grid;grid-template-columns:1fr auto;font-size:9.5pt;margin-bottom:2px;}
+  .edu-m{font-weight:500;}
+  .edu-s{font-weight:300;color:var(--dim);}
+  .edu-d{font-size:8.5pt;color:var(--light);text-align:right;white-space:nowrap;}
+  .edu-note{font-size:8.5pt;color:var(--dim);margin-bottom:4px;}
+
+  /* Experience */
+  .exp{margin-bottom:6px;}.exp:last-child{margin-bottom:0;}
+  .exp-top{display:grid;grid-template-columns:1fr auto;align-items:baseline;}
+  .exp-org{font-weight:600;font-size:10pt;}
+  .exp-date{font-size:8.5pt;color:var(--light);}
+  .exp-role{font-size:9pt;color:var(--dim);margin-bottom:2px;}
+  ul.b{padding-left:14px;margin:0;}
+  ul.b li{font-size:9pt;color:var(--dim);margin-bottom:1px;line-height:1.45;}
+  b{color:var(--ink);font-weight:600;}
+
+  /* Projects */
+  .pj-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;}
+  .pj{font-size:8.5pt;line-height:1.45;padding:2px 0;}
+  .pj-name{font-weight:600;color:var(--ink);font-size:9pt;}
+  .pj-desc{color:var(--dim);}
+  .aw{display:inline;font-size:7.5pt;color:var(--light);}
+
+  /* Skills */
+  .sk{font-size:9pt;color:var(--dim);line-height:1.55;}
+  .sk b{color:var(--ink);font-weight:500;margin-right:2px;}
+
+  @media print{body{background:white;}.page{width:100%;margin:0;padding:10mm 14mm 10mm 16mm;}@page{size:A4;margin:0;}}
+  @media screen{body{background:#e8e8e8;padding:20px 0 40px;}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="hdr-name">Tu Wen (Twone)</div>
+    <div class="hdr-info">
+      <a href="mailto:twonehk2016@gmail.com">twonehk2016@gmail.com</a> · (+86) 186-8151-7818<br/>
+      <a href="https://0xtwone.com">0xtwone.com</a> · <a href="https://github.com/0xtwone">GitHub</a> · <a href="https://x.com/tokyo10086">Twitter</a>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    6+ years of cross-industry experience spanning Web3 community governance, AI product management, genomics, and investigative journalism. Core contributor to Uncommons / GCC / Gitcoin DeSci with multiple 0→1 project launches. 6 hackathon award-winning projects (incl. ETHKL Finalist 1st Prize). Currently focused on AI × Games and World Model research.
+  </div>
+
+  <!-- EDUCATION -->
+  <section>
+    <div class="st">Education</div>
+    <div class="edu"><span><span class="edu-m">The Chinese University of Hong Kong</span> <span class="edu-s">— M.A. Government &amp; Politics (Political Economy)</span></span><span class="edu-d">2016 – 2017</span></div>
+    <div class="edu"><span><span class="edu-m">Minzu University of China</span> <span class="edu-s">— B.A. Economics</span></span><span class="edu-d">2012 – 2016</span></div>
+    <div class="edu-note">Top 15% GPA · First Class Scholarship · Excellent Thesis Award · SUNY Exchange, New York (2014) · IELTS 6.5</div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <div class="st">Experience</div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">GCC「Global Chinese Community of Universal Digital Commons」</span><span class="exp-date">2024 – Present</span></div>
+      <div class="exp-role">Investment Committee Member · Core Contributor &amp; Community Lead</div>
+      <ul class="b">
+        <li>Independently reviewed <b>80+</b> crypto open-source projects (12.5% pass rate), allocating grants to <b>10</b> projects via decentralized voting</li>
+        <li>Organized OpenClaw Hackathon series; drove growth of <b>5+</b> public goods (DeFi HackerLabs, Funding the Commons, INS)</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Uncommons</span><span class="exp-date">2022 – 2024</span></div>
+      <div class="exp-role">Community Lead · Core Contributor</div>
+      <ul class="b">
+        <li>Built governance framework, website, workflows and organizational structure from scratch (0→1); established active communities across <b>4 platforms</b> within 6 months</li>
+        <li>Planned and executed <b>20+</b> events (AMAs, crypto side events); drove content co-creation, boosting community engagement by <b>300%+</b></li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Gitcoin DeSci / DeSci Asia</span><span class="exp-date">2023 – 2024</span></div>
+      <div class="exp-role">Working Group Member · Multi-sig Holder</div>
+      <ul class="b">
+        <li>Led GG20 &amp; GG21 DeSci Rounds — GG20 became the first Gitcoin round with multilingual (Chinese) support; reviewed <b>70+</b> DeSci projects</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Ali Health · 阿里健康 (Alibaba Group)</span><span class="exp-date">2021 – 2022</span></div>
+      <div class="exp-role">Knowledge Graph PM · Content Ops</div>
+      <ul class="b">
+        <li>Built CCT medical terminology set (<b>100K+</b> entities), vaccine ontology, and KBQA system; integrated DAMO Academy algorithms into medical AI editor</li>
+        <li>Designed multi-channel C-end content solutions with user-segmented personalized recommendations, achieving <b>20%+ content penetration OKR 2 months ahead</b> of schedule</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">BGI Genomics · 华大基因</span><span class="exp-date">2018 – 2021</span></div>
+      <div class="exp-role">Government Project Manager</div>
+      <ul class="b">
+        <li>Managed <b>64</b> government projects across <b>15+ provinces</b>; deployed as city-level PM in Zhangjiakou — established special task force, coordinated with Health Commission</li>
+        <li>Contributed to COVID-19 testing ops, newborn genetic screening, and Greater Bay Area NIPT health economics study; health livestreams reached <b>1.8M+</b> views</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Minsheng Times · 民声时报</span><span class="exp-date">2012 – 2016</span></div>
+      <div class="exp-role">Honorary President · News Director</div>
+      <ul class="b">
+        <li>Authored <b>60+</b> articles; Best Reporter 2012. Cover story in <i>China Economic Information Magazine</i>: "Undercurrents at the China–Vietnam Border" (2014, Issue 18)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <div class="st">Hackathon Projects &amp; Awards</div>
+    <div class="pj-grid">
+      <div class="pj"><span class="pj-name">Guardian of GalaxETHs</span> (2024)<br/><span class="pj-desc">Play-to-learn full-chain game</span><br/><span class="aw">🏆 ETHKL Finalist 1st Prize · WLD Best Public Goods · Scroll Best Community App</span></div>
+      <div class="pj"><span class="pj-name">Simulated Evolution</span> (2026)<br/><span class="pj-desc">AI agents self-evolving in a simulated universe</span><br/><span class="aw">🏆 Super Creator Live Demo Selection · 暴造 BOOM 2026</span></div>
+      <div class="pj"><span class="pj-name">VoxGuard</span> (2024)<br/><span class="pj-desc">ZK anonymous whistleblowing for Latin America</span><br/><span class="aw">🏆 Polygon Best ZK Apps · Circle Best Real-World Solution</span></div>
+      <div class="pj"><span class="pj-name">Silent Wars</span> (2024)<br/><span class="pj-desc">Anti-censorship governance full-chain game</span><br/><span class="aw">🏆 EF Best Use of MACI (5th) · Dynamic Best TG Mini App</span></div>
+      <div class="pj"><span class="pj-name">Nemo</span> (2025)<br/><span class="pj-desc">On-chain AI pet platform (Polkadot + Aptos)</span><br/><span class="aw">🏆 Base Builder House 2nd Prize · Consensus HK Polkadot Best Award</span></div>
+      <div class="pj"><span class="pj-name">OpenClaw Lobster</span> (2025–)<br/><span class="pj-desc">Embodied AI agent collecting world-model data</span><br/><span class="aw">🔧 In Progress</span></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <div class="st">Skills</div>
+    <div class="sk"><b>Languages:</b> Mandarin (native) · English (IELTS 6.5, TOEFL in prep) · Cantonese &nbsp;&nbsp;<b>Technical:</b> Knowledge Graph · Python · Data Analysis · Blockchain / Smart Contracts · Web3<br/><b>Other:</b> Community ops · Event production · Content strategy · Qualitative research · Academic writing (CN &amp; EN) · Kernel Fellow · Network School</div>
+  </section>
+
+</div>
+</body>
+</html>

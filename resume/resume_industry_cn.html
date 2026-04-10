@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>涂雯 — 个人简历</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+  :root { --ink:#1a1a1a; --dim:#444; --light:#777; --rule:#ccc; --accent:#1f4e79; }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10.5pt;color:var(--ink);background:#fff;line-height:1.55;}
+  .page{width:210mm;height:297mm;overflow:hidden;margin:0 auto;padding:12mm 16mm 10mm 18mm;background:#fff;}
+
+  /* Header — compact two-row */
+  .hdr{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2.5px solid var(--ink);padding-bottom:6px;margin-bottom:8px;}
+  .hdr-name{font-family:'Noto Serif SC',serif;font-size:22pt;font-weight:600;letter-spacing:3px;line-height:1.15;}
+  .hdr-en{font-size:10pt;font-weight:300;color:var(--dim);margin-left:6px;letter-spacing:0.5px;font-family:Georgia,serif;}
+  .hdr-info{text-align:right;font-size:9pt;color:var(--dim);line-height:1.6;}
+  .hdr-info a{color:var(--dim);text-decoration:none;}
+
+  /* Summary bar */
+  .summary{font-size:9.5pt;color:var(--dim);margin-bottom:8px;line-height:1.55;border-left:3px solid var(--accent);padding:4px 0 4px 10px;}
+
+  /* Section */
+  section{margin-bottom:7px;}
+  .st{font-size:9pt;font-weight:700;letter-spacing:3px;color:var(--accent);border-bottom:1px solid var(--rule);padding-bottom:2px;margin-bottom:5px;}
+
+  /* Education — single-line style */
+  .edu{display:grid;grid-template-columns:1fr auto;font-size:9.5pt;margin-bottom:3px;}
+  .edu-main{font-weight:500;}
+  .edu-sub{color:var(--dim);font-weight:400;}
+  .edu-date{color:var(--light);font-size:8.5pt;text-align:right;white-space:nowrap;}
+  .edu-note{font-size:8.5pt;color:var(--dim);margin-bottom:4px;}
+
+  /* Experience */
+  .exp{margin-bottom:6px;}
+  .exp:last-child{margin-bottom:0;}
+  .exp-top{display:grid;grid-template-columns:1fr auto;align-items:baseline;}
+  .exp-org{font-weight:600;font-size:10pt;}
+  .exp-date{font-size:8.5pt;color:var(--light);}
+  .exp-role{font-size:9pt;color:var(--dim);margin-bottom:2px;}
+  ul.b{padding-left:14px;margin:0;}
+  ul.b li{font-size:9pt;color:var(--dim);margin-bottom:1px;line-height:1.5;}
+  b{color:var(--ink);font-weight:600;}
+
+  /* Projects — ultra compact */
+  .pj-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 16px;}
+  .pj{font-size:8.5pt;line-height:1.5;padding:2px 0;}
+  .pj-name{font-weight:600;color:var(--ink);font-size:9pt;}
+  .pj-desc{color:var(--dim);}
+  .aw{display:inline;font-size:7.5pt;color:var(--light);}
+
+  /* Skills — inline */
+  .sk{font-size:9pt;color:var(--dim);line-height:1.6;}
+  .sk b{color:var(--ink);font-weight:500;margin-right:2px;}
+
+  @media print{body{background:white;}.page{width:100%;margin:0;padding:10mm 14mm 10mm 16mm;}@page{size:A4;margin:0;}}
+  @media screen{body{background:#e8e8e8;padding:20px 0 40px;}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="hdr-name">涂雯 <span class="hdr-en">Tu Wen (Twone)</span></div>
+    <div class="hdr-info">
+      <a href="mailto:twonehk2016@gmail.com">twonehk2016@gmail.com</a> · (+86) 186-8151-7818<br/>
+      <a href="https://0xtwone.com">0xtwone.com</a> · <a href="https://github.com/0xtwone">GitHub</a> · <a href="https://x.com/tokyo10086">Twitter</a>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    6 年跨行业经验，横跨 Web3 社区治理、AI 产品管理、基因组学与调查新闻，多次主导 0→1 项目。Uncommons / GCC / Gitcoin DeSci 核心贡献者，6 个黑客松获奖项目（含 ETHKL 总决赛一等奖）。当前专注 AI × 游戏与世界模型研究。
+  </div>
+
+  <!-- 教育 -->
+  <section>
+    <div class="st">教育背景</div>
+    <div class="edu"><span><span class="edu-main">香港中文大学</span> <span class="edu-sub">— 政府与政治（大中华地区）硕士 · 政治经济方向</span></span><span class="edu-date">2016 – 2017</span></div>
+    <div class="edu"><span><span class="edu-main">中央民族大学</span> <span class="edu-sub">— 经济学 学士</span></span><span class="edu-date">2012 – 2016</span></div>
+    <div class="edu-note">绩点前 15% · 专业一等奖学金 · 优秀毕业论文 · URTP 一等奖 · 纽约州立大学交换（2014）· IELTS 6.5</div>
+  </section>
+
+  <!-- 工作经历 -->
+  <section>
+    <div class="st">工作经历</div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">GCC「Global Chinese Community of Universal Digital Commons」</span><span class="exp-date">2024 – 至今</span></div>
+      <div class="exp-role">投委会成员 · 核心贡献者 & 社区负责人</div>
+      <ul class="b">
+        <li>独立评审 <b>80+</b> 个 crypto 开源项目，筛选率 12.5%，通过去中心化投票机制完成 <b>10</b> 个项目的资金拨付</li>
+        <li>牵头组织 OpenClaw Hackathon 系列活动；推动 DeFi HackerLabs、Funding the Commons、INS 等 <b>5+</b> 公共物品项目持续发展</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Uncommons</span><span class="exp-date">2022 – 2024</span></div>
+      <div class="exp-role">社区主理人 · 核心贡献者</div>
+      <ul class="b">
+        <li>从零搭建社区治理框架、官网、协作流程与组织架构（0→1），<b>6 个月内</b>在 TG / 微信 / Discord / Twitter 四平台建成活跃社群</li>
+        <li>策划执行 <b>20+</b> 场线上线下活动（AMA、crypto side events），推动知识共学与内容共创，社群活跃度提升 <b>300%+</b></li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">Gitcoin DeSci / DeSci Asia</span><span class="exp-date">2023 – 2024</span></div>
+      <div class="exp-role">工作组成员 · 多签持有者</div>
+      <ul class="b">
+        <li>主导推动 GG20 & GG21 两轮 DeSci Round，使 GG20 成为首个支持多语言申请（含中文）的 Gitcoin 轮次，独立评审 <b>70+</b> 个 DeSci 项目</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">阿里健康（阿里巴巴集团）</span><span class="exp-date">2021 – 2022</span></div>
+      <div class="exp-role">医疗知识图谱 PM · 运营专家</div>
+      <ul class="b">
+        <li>主导构建 CCT 中文医疗术语集（<b>10万+</b> 条实体）、疫苗知识图谱本体设计及 KBQA 自然语言问答系统，结合达摩院算法打造 AI 编辑器</li>
+        <li>设计多层次 C 端内容解决方案，在 Feed 流、公众号、小程序、社区等渠道基于用户分层千人千面推荐，<b>提前 2 个月</b>达成内容渗透率 <b>20%+ OKR</b></li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">华大基因（BGI Genomics）</span><span class="exp-date">2018 – 2021</span></div>
+      <div class="exp-role">政府项目 PM · 战略分析师</div>
+      <ul class="b">
+        <li>统筹管理全国 <b>64</b> 个政府合作项目（覆盖 <b>15+</b> 省市）；外派张家口市任地市项目负责人，成立专项推进小组，协调卫健委落地实施</li>
+        <li>参与新冠核酸检测、深圳市新生儿耳聋基因筛查及大湾区 NIPT 卫生经济学项目；策划健康推广直播累计 <b>180万+</b> 观看</li>
+      </ul>
+    </div>
+
+    <div class="exp">
+      <div class="exp-top"><span class="exp-org">民声时报</span><span class="exp-date">2012 – 2016</span></div>
+      <div class="exp-role">名誉社长 · 新闻中心主任 · 记者</div>
+      <ul class="b">
+        <li>独立撰写 <b>60+</b> 篇稿件，获 2012 年度优秀记者；以《中国经济信息》特派记者身份在中越边境采编封面特稿《潜流》（2014, (18):30-31）</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 项目与获奖 -->
+  <section>
+    <div class="st">黑客松项目与获奖</div>
+    <div class="pj-grid">
+      <div class="pj"><span class="pj-name">Guardian of GalaxETHs</span> (2024)<br/><span class="pj-desc">Play-to-learn 全链游戏</span><br/><span class="aw">🏆 ETHKL 总决赛一等奖 · WLD 最佳公共物品 · Scroll 最佳社区应用</span></div>
+      <div class="pj"><span class="pj-name">模拟进化 Simulated Evolution</span> (2026)<br/><span class="pj-desc">AI 智能体自我进化模拟宇宙</span><br/><span class="aw">🏆 超级创造者现场 Demo 入选 · 暴造 BOOM 2026</span></div>
+      <div class="pj"><span class="pj-name">VoxGuard</span> (2024)<br/><span class="pj-desc">基于 ZK 的拉美匿名举报平台</span><br/><span class="aw">🏆 Polygon Best ZK Apps · Circle 最佳真实世界解决方案</span></div>
+      <div class="pj"><span class="pj-name">Silent Wars</span> (2024)<br/><span class="pj-desc">抗审查治理全链游戏</span><br/><span class="aw">🏆 EF Best Use of MACI 第5名 · Dynamic 最佳 TG Mini App</span></div>
+      <div class="pj"><span class="pj-name">Nemo</span> (2025)<br/><span class="pj-desc">链上 AI 宠物平台 (Polkadot + Aptos)</span><br/><span class="aw">🏆 Base Builder House 二等奖 · Consensus HK 2025 Polkadot 最佳奖</span></div>
+      <div class="pj"><span class="pj-name">OpenClaw 龙虾</span> (2025–)<br/><span class="pj-desc">具身 AI 智能体，搭载摄像头采集世界模型训练数据</span><br/><span class="aw">🔧 进行中</span></div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section>
+    <div class="st">技能</div>
+    <div class="sk"><b>语言：</b>普通话（母语）· 英语（IELTS 6.5，TOEFL 备考中）· 粤语 &nbsp;&nbsp;<b>技术：</b>知识图谱 · Python · 数据分析 · 区块链 / 智能合约 · Web3<br/><b>其他：</b>社区运营 · 活动策划 · 内容策略 · 质性研究 · 学术写作（中英文）· Kernel Fellow · Network School 成员</div>
+  </section>
+
+</div>
+</body>
+</html>

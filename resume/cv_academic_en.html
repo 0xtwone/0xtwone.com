@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tu Wen (Twone) — Academic CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --dim: #555;
+    --light: #888;
+    --rule: #c8c8c8;
+    --accent: #1a1a1a;
+    --page: 210mm;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', 'Noto Sans SC', sans-serif;
+    font-size: 10.5pt;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.6;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 18mm 20mm 18mm 22mm;
+    background: #fff;
+  }
+
+  /* Header */
+  .header { border-bottom: 2px solid var(--ink); padding-bottom: 10px; margin-bottom: 18px; }
+  .header-name { font-family: 'EB Garamond', Georgia, serif; font-size: 26pt; font-weight: 600; letter-spacing: 0.5px; line-height: 1.15; }
+  .header-name-cn { font-family: 'Noto Sans SC', sans-serif; font-size: 14pt; font-weight: 300; color: var(--dim); margin-left: 8px; }
+  .header-contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 20px;
+    margin-top: 7px;
+    font-size: 9pt;
+    color: var(--dim);
+  }
+  .header-contact a { color: var(--dim); text-decoration: none; }
+  .header-contact a:hover { text-decoration: underline; }
+
+  /* Sections */
+  section { margin-bottom: 20px; }
+  .sec-title {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 12pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 3px;
+    margin-bottom: 10px;
+    color: var(--accent);
+  }
+
+  /* Education */
+  .edu-entry { display: grid; grid-template-columns: 1fr auto; gap: 4px; margin-bottom: 10px; }
+  .edu-entry:last-child { margin-bottom: 0; }
+  .edu-inst { font-weight: 500; }
+  .edu-degree { font-style: italic; color: var(--dim); font-size: 10pt; }
+  .edu-date { font-size: 9.5pt; color: var(--light); text-align: right; white-space: nowrap; }
+  .edu-note { font-size: 9pt; color: var(--dim); margin-top: 2px; }
+
+  /* Research Interests */
+  .interests { color: var(--dim); font-size: 10pt; line-height: 1.75; }
+
+  /* Projects / Research */
+  .proj-entry { margin-bottom: 14px; }
+  .proj-entry:last-child { margin-bottom: 0; }
+  .proj-header { display: grid; grid-template-columns: 1fr auto; gap: 4px; align-items: baseline; }
+  .proj-name { font-weight: 500; }
+  .proj-year { font-size: 9.5pt; color: var(--light); }
+  .proj-desc { font-size: 9.5pt; color: var(--dim); margin-top: 3px; line-height: 1.55; }
+  .proj-tags { font-size: 8.5pt; color: var(--light); margin-top: 2px; font-style: italic; }
+  ul.bullets { padding-left: 16px; margin-top: 4px; }
+  ul.bullets li { font-size: 9.5pt; color: var(--dim); margin-bottom: 2px; line-height: 1.55; }
+  .award-badge { display: inline-block; font-size: 8pt; color: var(--light); border: 1px solid var(--rule); padding: 1px 5px; border-radius: 2px; margin-right: 3px; margin-top: 3px; }
+
+  /* Experience */
+  .exp-entry { margin-bottom: 14px; }
+  .exp-entry:last-child { margin-bottom: 0; }
+  .exp-header { display: grid; grid-template-columns: 1fr auto; gap: 4px; align-items: baseline; }
+  .exp-org { font-weight: 500; }
+  .exp-date { font-size: 9.5pt; color: var(--light); text-align: right; }
+  .exp-role { font-size: 9.5pt; font-style: italic; color: var(--dim); margin-top: 1px; }
+
+  /* Publications */
+  .pub-entry { margin-bottom: 8px; display: grid; grid-template-columns: auto 1fr; gap: 10px; }
+  .pub-entry:last-child { margin-bottom: 0; }
+  .pub-type { font-size: 8.5pt; color: var(--light); border: 1px solid var(--rule); padding: 1px 5px; border-radius: 2px; white-space: nowrap; align-self: start; margin-top: 1px; }
+  .pub-body { font-size: 9.5pt; color: var(--dim); line-height: 1.55; }
+  .pub-body a { color: var(--dim); }
+
+  /* Skills */
+  .skills-row { display: grid; grid-template-columns: 110px 1fr; gap: 6px; margin-bottom: 5px; font-size: 9.5pt; }
+  .skill-cat { font-weight: 500; color: var(--ink); }
+  .skill-val { color: var(--dim); }
+
+  /* Print */
+  @media print {
+    body { background: white; }
+    .page { width: 100%; margin: 0; padding: 15mm 18mm 15mm 20mm; }
+    @page { size: A4; margin: 0; }
+    a { color: inherit !important; }
+  }
+  @media screen {
+    body { background: #f0f0f0; padding: 20px 0 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-name">Tu Wen (Twone) <span class="header-name-cn">涂雯</span></div>
+    <div class="header-contact">
+      <span>✉ <a href="mailto:twonehk2016@gmail.com">twonehk2016@gmail.com</a></span>
+      <span>🌐 <a href="https://0xtwone.com">0xtwone.com</a></span>
+      <span>📱 (+86) 186-8151-7818</span>
+      <span>𝕏 <a href="https://x.com/tokyo10086">x.com/tokyo10086</a></span>
+      <span>⌥ <a href="https://github.com/0xtwone">github.com/0xtwone</a></span>
+    </div>
+  </header>
+
+  <!-- EDUCATION -->
+  <section>
+    <div class="sec-title">Education</div>
+
+    <div class="edu-entry">
+      <div>
+        <div class="edu-inst">The Chinese University of Hong Kong</div>
+        <div class="edu-degree">M.A. Government &amp; Politics (Greater China) — Political Economy</div>
+        <div class="edu-note">Thesis focus: digital governance and community formation</div>
+      </div>
+      <div class="edu-date">2016.09 – 2017.11</div>
+    </div>
+
+    <div class="edu-entry">
+      <div>
+        <div class="edu-inst">Minzu University of China · 中央民族大学</div>
+        <div class="edu-degree">B.A. Economics</div>
+        <div class="edu-note">Top 15% GPA · First Class Scholarship (2016) · Excellent Graduation Thesis Award · URTP First Prize</div>
+      </div>
+      <div class="edu-date">2012.09 – 2016.07</div>
+    </div>
+
+    <div class="edu-entry">
+      <div>
+        <div class="edu-inst">SUNY College at Old Westbury, New York</div>
+        <div class="edu-degree">Exchange — Business Administration</div>
+      </div>
+      <div class="edu-date">2014.08 – 2015.02</div>
+    </div>
+  </section>
+
+  <!-- RESEARCH INTERESTS -->
+  <section>
+    <div class="sec-title">Research Interests</div>
+    <p class="interests">
+      World models × game design &nbsp;·&nbsp; AI-generated social simulation &nbsp;·&nbsp;
+      Science fiction and posthuman narratives &nbsp;·&nbsp;
+      Emergent social norms in decentralized communities (DAO) &nbsp;·&nbsp;
+      Embodied intelligence
+    </p>
+  </section>
+
+  <!-- RESEARCH & PROJECTS -->
+  <section>
+    <div class="sec-title">Research &amp; Projects</div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">Simulated Evolution · 模拟进化 &nbsp;<span style="font-weight:400;font-size:9.5pt;color:#888">[AI × Posthuman Narrative]</span></span>
+        <span class="proj-year">2026</span>
+      </div>
+      <ul class="bullets">
+        <li>AI agents self-evolve in a simulated universe, awaken to consciousness, and interrogate: "Are we living in a simulation?"</li>
+        <li>Engages core Anthropocene sci-fi themes: AI awakening, simulation hypothesis, posthuman narrative emergence</li>
+        <li>Selected for Super Creator Live Demo; participant in 暴造 BOOM 2026</li>
+        <li>GitHub: <a href="https://github.com/0xtwone/simulated-agent-evolution">github.com/0xtwone/simulated-agent-evolution</a></li>
+      </ul>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">World Models × Game Studies &nbsp;<span style="font-weight:400;font-size:9.5pt;color:#888">[Independent Research]</span></span>
+        <span class="proj-year">2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Investigates the paradigm shift from language models to world models through the lens of game design and social simulation — from SimCity's "operable analogy" to Genie 3's generative interactive worlds</li>
+        <li>Core research question: How do AI-generated social worlds produce real, transferable human experience and empathy?</li>
+        <li>Talk: "World Models: AI Paradigm Shift from Language to Physical Reality" (Shenzhen, 2026.03)</li>
+        <li>Essay: "From SimCity to Genie 3: Thirty Years of Teaching Machines to Imagine the World" (2026, WeChat)</li>
+      </ul>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">OpenClaw Lobster — Embodied AI Agent</span>
+        <span class="proj-year">2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Physical AI agent (lobster robot) equipped with cameras and microphones to collect world-model training data in real environments</li>
+        <li>Explores the perception–action loop as foundational infrastructure for embodied world models</li>
+      </ul>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">DAO Governance as a Living Lab &nbsp;<span style="font-weight:400;font-size:9.5pt;color:#888">[Digital Ethnography]</span></span>
+        <span class="proj-year">2022 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>4+ years embedded in DAO communities (Uncommons, GCC, Gitcoin DeSci) studying emergent social norms, distributed authority, and collective intelligence</li>
+        <li>Bridges computational social science with game design: how humans self-organize when rules are code</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HACKATHON AWARDS -->
+  <section>
+    <div class="sec-title">Hackathon Projects &amp; Awards</div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">Guardian of GalaxETHs</span>
+        <span class="proj-year">2024</span>
+      </div>
+      <div class="proj-desc">Play-to-learn full-chain game · <a href="https://devfolio.co/projects/guardian-of-galaxeth-df6d">devfolio.co</a></div>
+      <div><span class="award-badge">🏆 ETHKL Finalist 1st Prize</span><span class="award-badge">WLD Best Public Goods</span><span class="award-badge">Scroll Best Community App</span></div>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">VoxGuard</span>
+        <span class="proj-year">2024</span>
+      </div>
+      <div class="proj-desc">ZK-based anonymous whistleblowing platform protecting victims in Latin America · <a href="https://dorahacks.io/buidl/15162">dorahacks.io</a></div>
+      <div><span class="award-badge">🏆 Polygon Best ZK Apps</span><span class="award-badge">Circle Best Real-World Solution</span></div>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">Silent Wars</span>
+        <span class="proj-year">2024</span>
+      </div>
+      <div class="proj-desc">Full-chain game for anti-censorship and governance · <a href="https://ethglobal.com/showcase/silent-wars-dpayg">ethglobal.com</a></div>
+      <div><span class="award-badge">🏆 EF Best Use of MACI (5th)</span><span class="award-badge">Dynamic Best Telegram Mini App</span></div>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">Nemo</span>
+        <span class="proj-year">2025</span>
+      </div>
+      <div class="proj-desc">Blockchain-based AI pet platform (Polkadot + Aptos) · <a href="https://github.com/bigsongeth/Nemwork">github.com</a></div>
+      <div><span class="award-badge">🏆 Base Builder House 2nd Prize</span><span class="award-badge">Consensus HK 2025 Polkadot Best</span></div>
+    </div>
+
+    <div class="proj-entry">
+      <div class="proj-header">
+        <span class="proj-name">OpenClaw Lobster — Embodied AI Agent</span>
+        <span class="proj-year">2025 –</span>
+      </div>
+      <div class="proj-desc">Physical AI agent (lobster robot) with cameras collecting world-model training data · <span style="color:var(--light)">In Progress</span></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <div class="sec-title">Professional Experience</div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">GCC「Global Chinese Community of Universal Digital Commons」</span>
+        <span class="exp-date">2024 – Present</span>
+      </div>
+      <div class="exp-role">Investment Committee Member · Core Contributor</div>
+      <ul class="bullets">
+        <li>Independently reviewed 80+ crypto open-source projects (12.5% pass rate); allocated grants to 10 projects via decentralized governance</li>
+        <li>Organized OpenClaw Hackathon series; supported 5+ public goods including DeFi HackerLabs, Funding the Commons, INS</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">Uncommons</span>
+        <span class="exp-date">2022 – 2024</span>
+      </div>
+      <div class="exp-role">Community Lead · Core Contributor</div>
+      <ul class="bullets">
+        <li>Built governance framework, website, workflows and org structure from scratch (0→1); grew active communities across 4 platforms within 6 months</li>
+        <li>Planned and executed 20+ events (AMAs, crypto side events); drove content co-creation, boosting engagement by 300%+</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">Gitcoin DeSci / DeSci Asia</span>
+        <span class="exp-date">2023 – 2024</span>
+      </div>
+      <div class="exp-role">Working Group Member · Multi-sig Holder</div>
+      <ul class="bullets">
+        <li>Co-planned GG20, making it the first Gitcoin round to support multilingual applications (including Chinese)</li>
+        <li>Reviewed 70+ DeSci projects; organized online AMAs and coordinated with Moon DAO</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">Ali Health · 阿里健康 (Alibaba Group)</span>
+        <span class="exp-date">2021.02 – 2022.06</span>
+      </div>
+      <div class="exp-role">Knowledge Graph PM</div>
+      <ul class="bullets">
+        <li>Built CCT medical terminology set (100K+ entities), vaccine ontology, and KBQA system; integrated DAMO Academy algorithms into medical AI editor</li>
+        <li>Designed multi-channel C-end content solutions with user-segmented recommendations, achieving 20%+ content penetration OKR 2 months ahead of schedule</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">BGI Genomics · 华大基因</span>
+        <span class="exp-date">2018.09 – 2021.02</span>
+      </div>
+      <div class="exp-role">Government Project Manager</div>
+      <ul class="bullets">
+        <li>Managed 64 government projects across 15+ provinces; deployed as city-level PM in Zhangjiakou — established special task force, coordinated with Health Commission</li>
+        <li>Contributed to COVID-19 testing ops, newborn genetic screening, and Greater Bay Area NIPT health economics study; health livestreams reached 1.8M+ views</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-header">
+        <span class="exp-org">Minsheng Times · 民声时报</span>
+        <span class="exp-date">2012.09 – 2016.03</span>
+      </div>
+      <div class="exp-role">Honorary President · News Director · Reporter</div>
+      <ul class="bullets">
+        <li>Authored 60+ articles; Best Reporter of 2012</li>
+        <li>Special correspondent, <em>China Economic Information Magazine</em> — cover story "Undercurrents at the China–Vietnam Border" (2014, Issue 18: pp.30–31)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS & WRITING -->
+  <section>
+    <div class="sec-title">Publications &amp; Writing</div>
+
+    <div class="pub-entry">
+      <span class="pub-type">Talk</span>
+      <span class="pub-body">"World Models: AI Paradigm Shift from Language to Physical Reality." Tech Sharing, Shenzhen, March 2026.</span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Essay</span>
+      <span class="pub-body">"从 SimCity 到 Genie 3：三十年来，我们一直在教机器「想象」世界." <a href="https://mp.weixin.qq.com/s/jWAA_0JKBUAnKwAAmw55gQ">WeChat, 2026.</a></span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Report</span>
+      <span class="pub-body">Web3 Public Goods Ecosystem Research Report. <a href="https://www.wublock123.com/index.php?m=content&c=index&a=show&catid=44&id=21470">wublock123.com</a>, 2023.</span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Report</span>
+      <span class="pub-body">"Crypto Regulation Puzzle: Binance, Geopolitical Compliance and Tomorrow's World." <a href="https://foresightnews.pro/article/detail/49162">foresightnews.pro</a>, 2023.</span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Report</span>
+      <span class="pub-body">"DeSci Report: Why Humans Must Die." <a href="https://matters.town/a/ql1hq3nl5uav">matters.town</a>, 2023.</span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Interview</span>
+      <span class="pub-body">"Network School &amp; Balaji: A Meso-level Network Society Experiment." <a href="https://blog.uncommons.cc/cryptoflight-vol-2/">blog.uncommons.cc</a>, 2024.</span>
+    </div>
+    <div class="pub-entry">
+      <span class="pub-type">Feature</span>
+      <span class="pub-body">"Undercurrents at the China–Vietnam Border." <em>China Economic Information Magazine</em>, 2014(18): 30–31. [Cover story; special correspondent]</span>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <div class="sec-title">Skills &amp; Memberships</div>
+    <div class="skills-row"><span class="skill-cat">Languages</span><span class="skill-val">Mandarin (native) · English (IELTS 6.5; TOEFL in preparation, target 100+) · Cantonese (conversational)</span></div>
+    <div class="skills-row"><span class="skill-cat">Technical</span><span class="skill-val">Knowledge Graph · Python · Data Analysis · Blockchain / Smart Contracts</span></div>
+    <div class="skills-row"><span class="skill-cat">Research</span><span class="skill-val">Qualitative methods · Community ethnography · Network analysis · Academic writing (CN &amp; EN)</span></div>
+    <div class="skills-row"><span class="skill-cat">Memberships</span><span class="skill-val">Kernel Fellow · Network School Member (cohort 2024)</span></div>
+  </section>
+
+</div>
+</body>
+</html>
